@@ -323,7 +323,7 @@ body {
         z-index: 1001;
     }
     
-    .nav-button.active a{
+    .nav-button.active {
         transform: translateX(0);
         opacity: 1;
         visibility: visible;
