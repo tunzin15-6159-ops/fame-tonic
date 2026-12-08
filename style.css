@@ -662,6 +662,16 @@ body {
         font-size: 10px;
     }
 
+    .left-box3 .terms {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 0 auto;
+    padding: 0;
+    text-align: center;
+    line-height: 1.8;
+ }
+
 }
 
 
