@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -88,4 +88,102 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
 </body>
+</html> -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FameTonic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="navbar"></div>
+    </header>
+    <div class="sec-navber">
+            <div class="logo">
+                <!-- fame <br>
+                <span>tonic</span> -->
+                <img src="images/logo2.png" alt="FameTonic Logo">
+            </div>
+        <div class="menu-wrapper">
+            <div class="nav-button" id="navLinks">
+               <a href="#about-us.html" id="fst">About us</a>
+               <a href="#contact.html">Contact</a>
+            </div>
+
+            <button class="menu-btn" id="menuBtn">
+               <span><i class="fa-solid fa-bars"></i></span> 
+            </button>
+        </div>
+    </div>
+    <section class="hero">
+        <div class="hero">
+            <div class="left-side">
+              <div class="left-box1">
+
+                <h1>
+                    Want to Turn Social Media Into 
+                    a Profitable Career?
+                </h1>
+        
+                <h2>Discover your way to success 
+                    with Fametonic:</h2>
+                
+                <p>Start growing your influence right away—no waiting required!</p>
+                <p>Create viral TikToks and Reels step by step with easy-to-follow lessons</p>
+                <p>Use a Personal AI Worker to boost your content</p>
+                <p>Learn from expert-led courses designed for aspiring influencers</p>
+                
+              </div>
+              <div class="left-box2">
+                <button class="start">
+                    GET STARTED  >
+                </button>
+
+                <h5 class="small-h5">
+                    1-minute quiz for personalized insights
+                </h5>
+              </div>
+              <div class="left-box3">
+                <h5 class="terms" >
+                    By clicking "Get Started", you agree with our Terms and
+                    Conditions, Privacy Policy, Subscription Terms.
+                </h5>
+                <footer>Fametonic 2025 ©All Rights Reserved</footer>
+              </div>
+            </div>
+        <div class="right-box">
+            <img src="images/rightimage.jpg" alt="">
+        </div>
+      </div>
+    </section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", function() {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+
+
+</body>
 </html>
+
